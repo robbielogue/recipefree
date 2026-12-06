@@ -1,0 +1,19 @@
+{
+  "name": "Recipefree",
+  "short_name": "Recipefree",
+  "description": "Fast, offline, zero-account recipe box with auto-compressed photos, batch scaling, and kitchen notes.",
+  "start_url": "/recipefree/",
+  "scope": "/recipefree/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
